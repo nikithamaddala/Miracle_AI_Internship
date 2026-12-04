@@ -155,3 +155,19 @@ for i in Employee_Records:
     print("Budget Utilization:", round(budget_utilization, 2), "%")
     print("Spending Status:", spending_status)
     print("-" * 40)
+    
+##reducing the budget dynamically
+print("\n---------- DYNAMIC BUDGET REDUCTION ----------")
+for i in Employee_Records:
+    old_budget = i["allocated_budget"]
+    reducing_budget = int(input("Enter reduced budget for " + i["name"] + ": "))
+
+    if reducing_budget <= old_budget:
+        new_budget = old_budget - reducing_budget
+        i["allocated_budget"] = new_budget
+        print("\nEmployee Name:", i["name"])
+        print("Before Budget:", old_budget)
+        print("Reduced Amount:", reducing_budget)
+        print("After Reduced Budget:", new_budget)
+    else:
+        print("Reduction amount cannot exceed allocated budget.")
