@@ -1,4 +1,5 @@
-# Student Records
+# Student Records 10 students, including their names, student IDs, and marks in five subjects.
+
 students = [
     {"id": 101, "name": "Kohli", "marks": [45, 60, 70, 35, 90]},
     {"id": 102, "name": "Mirchi", "marks": [70, 84, 36, 23, 89]},
